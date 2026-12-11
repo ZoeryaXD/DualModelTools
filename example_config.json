@@ -1,0 +1,23 @@
+{
+  "plugin_name": "My Dual Armor",
+  "log_prefix": "dual",
+  "major": 1,
+  "minor": 0,
+  "patch": 0,
+  "mode": "valor",
+  "hide_mode": "alpha",
+  "normal": {
+    "path": "player\\mod\\m\\pl002\\m_helm002",
+    "bones": 19,
+    "vertices": 91332,
+    "indices": 322254,
+    "vertex_bytes": 2557296
+  },
+  "active": {
+    "path": "player\\mod\\m\\pl002\\m_body002",
+    "bones": 19,
+    "vertices": 91332,
+    "indices": 322254,
+    "vertex_bytes": 2557296
+  }
+}
